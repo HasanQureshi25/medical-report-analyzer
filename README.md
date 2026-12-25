@@ -98,7 +98,7 @@ pytest -v
 streamlit run app.py
 ```
 
-The app opens locally at **`http://localhost:8501`**.
+The app opens locally at **`http://localhost:8501`**. Upload [`sample_reports/sample_blood_report.txt`](sample_reports/sample_blood_report.txt) (100% synthetic demo data) to try the full pipeline right away.
 
 > **Tip for 6 GB GPUs & Apple Silicon:** [analyzer.py](analyzer.py) defaults to `MODEL = "qwen3.5:4b"`, `num_ctx=8192`, `reasoning=False`, `temperature=0`, and `keep_alive="30m"` so the model stays fast and warm in memory. On Linux, if `localhost` resolves oddly in a container, you can use `address = "127.0.0.1"` in `.streamlit/config.toml`.
 
@@ -114,6 +114,8 @@ medical-report-analyzer/
 ├── test_flags.py            # pytest unit tests for flags.py
 ├── requirements.txt         # Python dependencies
 ├── .streamlit/config.toml   # Localhost-only, no telemetry, 5 MB upload cap
+├── sample_reports/
+│   └── sample_blood_report.txt  # Synthetic demo blood test report for quick testing
 ├── assets/
 │   ├── banner.svg           # README hero banner
 │   ├── architecture.svg     # Local pipeline diagram
