@@ -1,0 +1,20 @@
+# Python & testing
+venv/
+__pycache__/
+*.pyc
+.pytest_cache/
+.env
+
+# Private / sample reports (never commit)
+reports/
+*.pdf
+
+# Internal planning & agent notes
+AGENTS.md
+ARCHITECTURE.md
+BUGCHECK.md
+DESIGN.md
+MEMORY.md
+PHASES.md
+SECURITY.md
+STUDY_GUIDE.md

@@ -1,0 +1,72 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 340" width="1200" height="340">
+  <defs>
+    <linearGradient id="bg" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#0B1220"/>
+      <stop offset="55%" stop-color="#0F2034"/>
+      <stop offset="100%" stop-color="#0B2E38"/>
+    </linearGradient>
+    <linearGradient id="accent" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#22D3EE"/>
+      <stop offset="100%" stop-color="#34D399"/>
+    </linearGradient>
+    <linearGradient id="glow" x1="0%" y1="0%" x2="0%" y2="100%">
+      <stop offset="0%" stop-color="#22D3EE" stop-opacity="0.18"/>
+      <stop offset="100%" stop-color="#22D3EE" stop-opacity="0"/>
+    </linearGradient>
+    <pattern id="grid" width="40" height="40" patternUnits="userSpaceOnUse">
+      <path d="M 40 0 L 0 0 0 40" fill="none" stroke="#38BDF8" stroke-opacity="0.06" stroke-width="1"/>
+    </pattern>
+  </defs>
+
+  <!-- Background -->
+  <rect width="1200" height="340" rx="18" fill="url(#bg)"/>
+  <rect width="1200" height="340" rx="18" fill="url(#grid)"/>
+
+  <!-- Subtle radial highlights -->
+  <circle cx="960" cy="170" r="190" fill="#14B8A6" fill-opacity="0.10"/>
+  <circle cx="140" cy="60" r="150" fill="#0EA5E9" fill-opacity="0.08"/>
+
+  <!-- Top accent bar -->
+  <rect x="0" y="0" width="1200" height="5" rx="2" fill="url(#accent)"/>
+
+  <!-- Left decorative shield + pulse icon -->
+  <g transform="translate(88, 92)">
+    <rect x="0" y="0" width="136" height="156" rx="22" fill="#0F172A" fill-opacity="0.72" stroke="#22D3EE" stroke-opacity="0.35" stroke-width="1.5"/>
+    <path d="M68 24 L108 40 V78 C108 106 90 126 68 136 C46 126 28 106 28 78 V40 Z"
+          fill="url(#glow)" stroke="url(#accent)" stroke-width="3" stroke-linejoin="round"/>
+    <polyline points="42,78 55,78 62,60 72,96 80,72 86,78 96,78"
+              fill="none" stroke="#34D399" stroke-width="3.2" stroke-linecap="round" stroke-linejoin="round"/>
+  </g>
+
+  <!-- Title & subtitle -->
+  <g transform="translate(262, 114)">
+    <rect x="0" y="-36" width="236" height="26" rx="13" fill="#0D9488" fill-opacity="0.22" stroke="#2DD4BF" stroke-opacity="0.45"/>
+    <text x="118" y="-19" font-family="Segoe UI, Inter, Arial, sans-serif" font-size="11.5" font-weight="600" letter-spacing="1.2" fill="#5EEAD4" text-anchor="middle">100% LOCAL • PRIVACY-FIRST</text>
+
+    <text x="0" y="28" font-family="Segoe UI, Inter, Arial, sans-serif" font-size="50" font-weight="700" fill="#F8FAFC" letter-spacing="-0.8">Medical Report Analyzer</text>
+    <text x="0" y="68" font-family="Segoe UI, Inter, Arial, sans-serif" font-size="19.5" font-weight="400" fill="#CBD5E1">Upload blood test PDFs, TXT files, or photos — extract values, flag ranges</text>
+    <text x="0" y="96" font-family="Segoe UI, Inter, Arial, sans-serif" font-size="19.5" font-weight="400" fill="#CBD5E1">deterministically in Python, and get a calm doctor-style explanation with chat.</text>
+
+    <!-- Tech pills -->
+    <g transform="translate(0, 124)" font-family="Segoe UI, Inter, Arial, sans-serif" font-size="12.5" font-weight="600">
+      <rect x="0" y="0" width="96" height="28" rx="7" fill="#1E293B" stroke="#334155"/>
+      <text x="48" y="18.5" fill="#E2E8F0" text-anchor="middle">Streamlit</text>
+
+      <rect x="108" y="0" width="106" height="28" rx="7" fill="#1E293B" stroke="#334155"/>
+      <text x="161" y="18.5" fill="#7DD3FC" text-anchor="middle">LangChain</text>
+
+      <rect x="226" y="0" width="142" height="28" rx="7" fill="#1E293B" stroke="#334155"/>
+      <text x="297" y="18.5" fill="#6EE7B7" text-anchor="middle">Ollama qwen3.5</text>
+
+      <rect x="380" y="0" width="94" height="28" rx="7" fill="#1E293B" stroke="#334155"/>
+      <text x="427" y="18.5" fill="#FCD34D" text-anchor="middle">Pydantic</text>
+
+      <rect x="486" y="0" width="106" height="28" rx="7" fill="#1E293B" stroke="#334155"/>
+      <text x="539" y="18.5" fill="#C4B5FD" text-anchor="middle">Vision OCR</text>
+    </g>
+  </g>
+
+  <!-- Right subtle EKG baseline -->
+  <polyline points="960,170 1005,170 1020,132 1038,208 1054,152 1068,170 1125,170"
+            fill="none" stroke="url(#accent)" stroke-opacity="0.32" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"/>
+</svg>

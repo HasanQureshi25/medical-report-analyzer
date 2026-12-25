@@ -1,0 +1,75 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1120 220" width="1120" height="220">
+  <defs>
+    <marker id="arrow" markerWidth="10" markerHeight="10" refX="7" refY="3.5" orient="auto">
+      <polygon points="0 0, 8 3.5, 0 7" fill="#38BDF8"/>
+    </marker>
+    <linearGradient id="cardBg" x1="0%" y1="0%" x2="0%" y2="100%">
+      <stop offset="0%" stop-color="#1E293B"/>
+      <stop offset="100%" stop-color="#0F172A"/>
+    </linearGradient>
+  </defs>
+
+  <rect width="1120" height="220" rx="14" fill="#0B1220"/>
+  <text x="560" y="34" font-family="Segoe UI, Inter, Arial, sans-serif" font-size="13" font-weight="600" letter-spacing="1.4" fill="#64748B" text-anchor="middle">HOW IT WORKS — LOCAL IN-MEMORY PIPELINE</text>
+
+  <!-- Step 1 -->
+  <g transform="translate(26, 62)">
+    <rect width="150" height="106" rx="12" fill="url(#cardBg)" stroke="#334155" stroke-width="1.5"/>
+    <text x="75" y="28" font-family="Segoe UI, Arial, sans-serif" font-size="11" font-weight="700" fill="#38BDF8" text-anchor="middle">01 • UPLOAD</text>
+    <text x="75" y="56" font-family="Segoe UI, Arial, sans-serif" font-size="15" font-weight="700" fill="#F8FAFC" text-anchor="middle">Report File</text>
+    <text x="75" y="78" font-family="Segoe UI, Arial, sans-serif" font-size="11.5" fill="#94A3B8" text-anchor="middle">PDF • TXT • PNG • JPG</text>
+    <text x="75" y="94" font-family="Segoe UI, Arial, sans-serif" font-size="10.5" fill="#64748B" text-anchor="middle">Never saved to disk</text>
+  </g>
+  <line x1="176" y1="115" x2="206" y2="115" stroke="#38BDF8" stroke-width="2" marker-end="url(#arrow)"/>
+
+  <!-- Step 2 -->
+  <g transform="translate(212, 62)">
+    <rect width="156" height="106" rx="12" fill="url(#cardBg)" stroke="#334155" stroke-width="1.5"/>
+    <text x="78" y="28" font-family="Segoe UI, Arial, sans-serif" font-size="11" font-weight="700" fill="#A78BFA" text-anchor="middle">02 • READ / OCR</text>
+    <text x="78" y="56" font-family="Segoe UI, Arial, sans-serif" font-size="15" font-weight="700" fill="#F8FAFC" text-anchor="middle">pypdf + Vision</text>
+    <text x="78" y="78" font-family="Segoe UI, Arial, sans-serif" font-size="11.5" fill="#94A3B8" text-anchor="middle">Text PDF or fallback</text>
+    <text x="78" y="94" font-family="Segoe UI, Arial, sans-serif" font-size="10.5" fill="#64748B" text-anchor="middle">pypdfium2 + qwen3.5</text>
+  </g>
+  <line x1="368" y1="115" x2="398" y2="115" stroke="#38BDF8" stroke-width="2" marker-end="url(#arrow)"/>
+
+  <!-- Step 3 -->
+  <g transform="translate(404, 62)">
+    <rect width="156" height="106" rx="12" fill="url(#cardBg)" stroke="#334155" stroke-width="1.5"/>
+    <text x="78" y="28" font-family="Segoe UI, Arial, sans-serif" font-size="11" font-weight="700" fill="#FBBF24" text-anchor="middle">03 • EXTRACT (LLM)</text>
+    <text x="78" y="56" font-family="Segoe UI, Arial, sans-serif" font-size="15" font-weight="700" fill="#F8FAFC" text-anchor="middle">Structured JSON</text>
+    <text x="78" y="78" font-family="Segoe UI, Arial, sans-serif" font-size="11.5" fill="#94A3B8" text-anchor="middle">Pydantic Report schema</text>
+    <text x="78" y="94" font-family="Segoe UI, Arial, sans-serif" font-size="10.5" fill="#64748B" text-anchor="middle">json_schema • temp 0</text>
+  </g>
+  <line x1="560" y1="115" x2="590" y2="115" stroke="#38BDF8" stroke-width="2" marker-end="url(#arrow)"/>
+
+  <!-- Step 4 -->
+  <g transform="translate(596, 62)">
+    <rect width="156" height="106" rx="12" fill="url(#cardBg)" stroke="#10B981" stroke-width="1.8"/>
+    <text x="78" y="28" font-family="Segoe UI, Arial, sans-serif" font-size="11" font-weight="700" fill="#34D399" text-anchor="middle">04 • FLAG (PYTHON)</text>
+    <text x="78" y="56" font-family="Segoe UI, Arial, sans-serif" font-size="15" font-weight="700" fill="#F8FAFC" text-anchor="middle">flags.py Check</text>
+    <text x="78" y="78" font-family="Segoe UI, Arial, sans-serif" font-size="11.5" fill="#94A3B8" text-anchor="middle">LOW • HIGH • normal</text>
+    <text x="78" y="94" font-family="Segoe UI, Arial, sans-serif" font-size="10.5" fill="#64748B" text-anchor="middle">Repeatable &amp; tested</text>
+  </g>
+  <line x1="752" y1="115" x2="782" y2="115" stroke="#38BDF8" stroke-width="2" marker-end="url(#arrow)"/>
+
+  <!-- Step 5 -->
+  <g transform="translate(788, 62)">
+    <rect width="156" height="106" rx="12" fill="url(#cardBg)" stroke="#334155" stroke-width="1.5"/>
+    <text x="78" y="28" font-family="Segoe UI, Arial, sans-serif" font-size="11" font-weight="700" fill="#38BDF8" text-anchor="middle">05 • EXPLAIN (LLM)</text>
+    <text x="78" y="56" font-family="Segoe UI, Arial, sans-serif" font-size="15" font-weight="700" fill="#F8FAFC" text-anchor="middle">Doctor Summary</text>
+    <text x="78" y="78" font-family="Segoe UI, Arial, sans-serif" font-size="11.5" fill="#94A3B8" text-anchor="middle">1 plain paragraph +</text>
+    <text x="78" y="94" font-family="Segoe UI, Arial, sans-serif" font-size="10.5" fill="#64748B" text-anchor="middle">questions for doctor</text>
+  </g>
+  <line x1="944" y1="115" x2="974" y2="115" stroke="#38BDF8" stroke-width="2" marker-end="url(#arrow)"/>
+
+  <!-- Step 6 -->
+  <g transform="translate(980, 62)">
+    <rect width="114" height="106" rx="12" fill="url(#cardBg)" stroke="#334155" stroke-width="1.5"/>
+    <text x="57" y="28" font-family="Segoe UI, Arial, sans-serif" font-size="11" font-weight="700" fill="#2DD4BF" text-anchor="middle">06 • CHAT</text>
+    <text x="57" y="56" font-family="Segoe UI, Arial, sans-serif" font-size="15" font-weight="700" fill="#F8FAFC" text-anchor="middle">Follow-Up</text>
+    <text x="57" y="78" font-family="Segoe UI, Arial, sans-serif" font-size="11.5" fill="#94A3B8" text-anchor="middle">Ask &amp; discuss</text>
+    <text x="57" y="94" font-family="Segoe UI, Arial, sans-serif" font-size="10.5" fill="#64748B" text-anchor="middle">In-memory</text>
+  </g>
+
+  <text x="560" y="198" font-family="Segoe UI, Arial, sans-serif" font-size="11.5" fill="#64748B" text-anchor="middle">Raw report text &amp; JSON stay hidden • Zero cloud API calls • LangSmith tracing off • st.text() safe rendering</text>
+</svg>

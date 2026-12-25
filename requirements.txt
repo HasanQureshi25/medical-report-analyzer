@@ -1,0 +1,7 @@
+streamlit
+langchain-core
+langchain-ollama
+pydantic
+pypdf
+pypdfium2
+pytest
