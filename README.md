@@ -150,19 +150,4 @@ Tests in [test_flags.py](test_flags.py) cover:
 
 ---
 
-## Architecture Q&A
-
-| Question | Answer |
-|---|---|
-| Why LangChain? | It connects prompts, the local model, Pydantic schemas, and output parsers into clean pipelines. |
-| What is a chain? | Steps joined with `\|`, where one step's output feeds the next. |
-| Why Ollama? | Everything runs locally so sensitive reports never leave your computer. |
-| What is structured output? | The model is constrained to return JSON matching a Pydantic schema (`method="json_schema"`). |
-| Why `temperature=0`? | Makes extraction and explanations more consistent across runs. |
-| Why check numbers in Python? | Code gives repeatable, unit-tested comparisons; LLMs can slip on edge cases and commas. |
-| Is this RAG? | No — the whole report goes into the prompt. RAG is a possible future extension. |
-| Is the model trained on my data? | No — it uses an off-the-shelf local model with prompts only. |
-
----
-
-*Built as a clean, privacy-first learning project with Python, Streamlit, LangChain, Pydantic, and Ollama.*
+*Built as a clean, privacy-first project with Python, Streamlit, LangChain, Pydantic, and Ollama.*
