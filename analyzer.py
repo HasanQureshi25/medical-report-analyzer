@@ -147,8 +147,8 @@ def read_report(filename: str, data: bytes) -> str:
             images = [(png, "image/png") for png in render_pdf_pages_as_png(data)]
             text = ocr_images(images)
     elif lower_name.endswith(".txt"):
-        # errors="replace" avoids crashing on unusual text encodings.
-        text = data.decode("utf-8", errors="replace").strip()
+        # utf-8-sig strips Windows BOM; normalize line endings across Windows/macOS/Linux.
+        text = data.decode("utf-8-sig", errors="replace").replace("\r\n", "\n").replace("\r", "\n").strip()
     elif any(lower_name.endswith(ext) for ext in IMAGE_MIME_TYPES):
         mime_type = next(mime for ext, mime in IMAGE_MIME_TYPES.items() if lower_name.endswith(ext))
         text = ocr_image(data, mime_type)

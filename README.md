@@ -4,6 +4,7 @@
 
 <p align="center">
   <img src="https://img.shields.io/badge/Python-3.10%2B-3776AB?logo=python&logoColor=white" alt="Python 3.10+">
+  <img src="https://img.shields.io/badge/OS-Windows%20%7C%20macOS%20%7C%20Linux-475569" alt="Windows, macOS, and Linux">
   <img src="https://img.shields.io/badge/Streamlit-1.69%2B-FF4B4B?logo=streamlit&logoColor=white" alt="Streamlit">
   <img src="https://img.shields.io/badge/LangChain-Core%20%2B%20Ollama-1C3C3C" alt="LangChain">
   <img src="https://img.shields.io/badge/Model-Ollama%20qwen3.5%3A4b-0D9488" alt="Ollama qwen3.5:4b">
@@ -52,15 +53,22 @@ Upload a blood test report (**text PDF, scanned PDF, TXT, PNG, or JPG**). The ap
 ## Quickstart
 
 ### 1. Prerequisites
-- Python **3.10+**
-- [Ollama](https://ollama.com/) installed locally
+Works on **Windows, macOS, and Linux**. You need:
+- Python **3.10+** (on macOS/Linux, use `python3` if `python` isn't aliased)
+- [Ollama](https://ollama.com/) installed locally:
+  - **Windows:** Download the installer from [ollama.com](https://ollama.com/)
+  - **macOS:** Download from [ollama.com](https://ollama.com/) or run `brew install ollama`
+  - **Linux:** Run `curl -fsSL https://ollama.com/install.sh | sh`
 
-### 2. Pull the local model
+### 2. Start Ollama & pull the local model
 ```bash
-# Recommended for laptops / 6 GB VRAM GPUs (built-in vision support)
+# On Linux/macOS if Ollama isn't already running as a background app:
+# ollama serve
+
+# Recommended for laptops / 6 GB VRAM GPUs or Apple Silicon (built-in vision support)
 ollama pull qwen3.5:4b
 
-# Optional: larger model if you have more VRAM/RAM
+# Optional: larger model if you have more VRAM/unified memory
 # ollama pull qwen3.5:9b
 ```
 
@@ -68,13 +76,19 @@ ollama pull qwen3.5:4b
 ```bash
 git clone https://github.com/HasanQureshi25/medical-report-analyzer.git
 cd medical-report-analyzer
+```
 
+**Windows (PowerShell):**
+```powershell
 python -m venv venv
-# Windows (PowerShell)
 venv\Scripts\activate
-# macOS / Linux
-source venv/bin/activate
+pip install -r requirements.txt
+```
 
+**macOS / Linux (Terminal):**
+```bash
+python3 -m venv venv
+source venv/bin/activate
 pip install -r requirements.txt
 ```
 
@@ -86,7 +100,7 @@ streamlit run app.py
 
 The app opens locally at **`http://localhost:8501`**.
 
-> **Tip for 6 GB GPUs:** [analyzer.py](analyzer.py) defaults to `MODEL = "qwen3.5:4b"`, `num_ctx=8192`, `reasoning=False`, `temperature=0`, and `keep_alive="30m"` so the model stays fast and warm in VRAM without spilling to CPU.
+> **Tip for 6 GB GPUs & Apple Silicon:** [analyzer.py](analyzer.py) defaults to `MODEL = "qwen3.5:4b"`, `num_ctx=8192`, `reasoning=False`, `temperature=0`, and `keep_alive="30m"` so the model stays fast and warm in memory. On Linux, if `localhost` resolves oddly in a container, you can use `address = "127.0.0.1"` in `.streamlit/config.toml`.
 
 ---
 
